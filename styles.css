@@ -1,0 +1,42 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+body {
+  height: 100vh;
+}
+
+.header, .main, .footer {
+  display: flex;
+  align-items: center; 
+}
+
+.header {
+  background-color: #007bff; 
+  height: 33vh;
+  justify-content: flex-start; 
+}
+
+.main {
+  background-color: #0cb829; 
+  height: 33vh;
+  justify-content: center; 
+}
+
+.footer {
+  background-color: #ffc107; 
+  height: 33vh;
+  justify-content: flex-end; 
+}
+
+.text {
+  font-size: 25px;
+  color: white;
+  font-weight: bold;
+  background-color: rgba(2, 2, 2, 0.5);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
